@@ -16,8 +16,8 @@ In between, I build small tools that each solve one problem well.
 #### Recently worked on
 
 <!-- TOOLS:START -->
-- **[n8n-nodes-teamupcalendar](https://github.com/Gr33ndev/n8n-nodes-teamupcalendar)** · [live](https://www.npmjs.com/package/n8n-nodes-teamupcalendar)
 - **[OnMyPlate](https://github.com/Gr33ndev/OnMyPlate)**: What's on your plate across Jira, GitLab and Bitbucket, in one local, read-only dashboard · [live](https://gr33ndev.github.io/OnMyPlate/)
+- **[n8n-nodes-teamupcalendar](https://github.com/Gr33ndev/n8n-nodes-teamupcalendar)** · [live](https://www.npmjs.com/package/n8n-nodes-teamupcalendar)
 - **[revive-private-pages](https://github.com/Gr33ndev/revive-private-pages)**
 <!-- TOOLS:END -->
 
